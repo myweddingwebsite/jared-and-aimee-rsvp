@@ -758,12 +758,71 @@
     .modal-overlay { background: rgba(42,34,29,0.55) !important; }
 
     .card .ja-venue { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(14px, 3.6vw, 17px);
-      color: #5A4D44 !important; margin-top: 6px; letter-spacing: 0.03em; }
+      color: #E7DCCB !important; margin-top: 6px; letter-spacing: 0.03em; }
     .card .status-bar.found, .card .status-bar.found * { color: #5C6858 !important; }
     .status-bar.found .status-dot { background: #5C6858 !important; }
 
     .card .tagline-band, .card .tagline-band * { text-shadow: 0 1px 2px rgba(42,34,29,0.25); }
     .card .deadline-band .deadline-label { color: #E8B878 !important; }
+
+    /* ---- Espresso card body · ivory text · candlelight-gold accents ---- */
+    .card { background: linear-gradient(180deg, #3B302A 0%, #3B302A 60%, #352B25 100%) !important; }
+    .card-f2 { background: #EDE6DB !important; }
+    .card-ib1 { border-color: rgba(232,184,120,0.55) !important; }
+    .card-ib2 { border-color: rgba(232,184,120,0.22) !important; }
+    .card, .card *:not(input) { color: #F5EFE6 !important; }
+    .card .header-eyebrow, .card .header-eyebrow *, .card .field-label, .card .guest-num { color: #E8B878 !important; }
+    .card .header-subtitle { color: #E7DCCB !important; }
+    .card .couple-amp { color: #E8B878 !important; }
+    .couple-name { -webkit-text-fill-color: #FFFFFF !important; color: #FFFFFF !important; }
+    .card .wedding-date, .card .header-title { color: #F5EFE6 !important; }
+    .names-rule-line-l { background: linear-gradient(90deg, transparent, #E8B878) !important; }
+    .names-rule-line-r { background: linear-gradient(90deg, #E8B878, transparent) !important; }
+    .names-rule-dot { background: #E8B878 !important; }
+    .card .names-rule-flower { color: #E8B878 !important; }
+    .field-input { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; border-bottom-color: rgba(251,243,230,0.5) !important; }
+    .field-input:focus { border-bottom-color: #E8B878 !important; }
+    .field-input::placeholder { color: rgba(251,243,230,0.6) !important; -webkit-text-fill-color: rgba(251,243,230,0.6) !important; }
+    .field-input:disabled { -webkit-text-fill-color: #FFFFFF !important; }
+    .guest-field-row.not-attending .field-input { -webkit-text-fill-color: rgba(251,243,230,0.42) !important; }
+    .status-bar.ready .status-dot { background: rgba(251,243,230,0.5) !important; }
+    .card .status-bar.found, .card .status-bar.found * { color: #C9D6BF !important; }
+    .status-bar.found .status-dot { background: #C9D6BF !important; }
+    .card .status-bar.not-found, .card .status-bar.not-found *, .card .status-bar.duplicate, .card .status-bar.duplicate *,
+    .card .status-bar.suggest, .card .status-bar.suggest * { color: #F6D3A6 !important; }
+    .status-bar.not-found .status-dot, .status-bar.duplicate .status-dot, .status-bar.suggest .status-dot { background: #F6D3A6 !important; }
+    .card .suggest-btn, .card .suggest-btn * { color: #3B302A !important; }
+    .card .suggest-btn .suggest-go { color: #5C6858 !important; }
+    .seat-panel { background: #332924 !important; border-top: 1px solid rgba(232,184,120,0.45) !important; border-bottom: 1px solid rgba(232,184,120,0.45) !important; }
+    .card .seat-number { color: #F3D3A3 !important; }
+    .note-section { background: #F5EFE6 !important; border: 1px solid #E8B878 !important; }
+    .card .note-section, .card .note-section * { color: #3B302A !important; }
+    .card .note-section strong, .card .plus-one-note strong, .card .note-section .sign-off { color: #3B302A !important; }
+    .card .note-section .note-rule-line { background: linear-gradient(90deg, transparent, #E8B878, transparent) !important; }
+    .card .note-section .note-rule-dot { background: #E8B878 !important; }
+    .toggle-track { border-color: rgba(232,184,120,0.6) !important; background: #F5EFE6 !important; }
+    .toggle-thumb { background: #E8B878 !important; }
+    .attend-toggle input:checked + .toggle-track { background: #E8B878 !important; border-color: #E8B878 !important; }
+    .attend-toggle input:checked + .toggle-track .toggle-thumb { background: #FFFFFF !important; }
+    .card .attend-toggle input:checked ~ .toggle-label { color: #F3D3A3 !important; }
+    .btn-submit { background: linear-gradient(135deg, #E8B878, #C9965A) !important; border: 1px solid #E8B878 !important; box-shadow: 0 6px 18px rgba(20,15,12,0.35) !important; }
+    .card .btn-submit, .card .btn-submit * { color: #2A221D !important; }
+    .btn-submit:hover:not(:disabled) { background: #E8B878 !important; }
+    .card .btn-spinner { border-color: rgba(58,15,23,0.3) !important; border-top-color: #2A221D !important; }
+    .tagline-band { background-color: #D2B07A !important; background-image: none !important;
+                    border-top: 1px solid #F5E3C4 !important; border-bottom: 1px solid #F5E3C4 !important; }
+    .card .tagline-band * { color: #2A221D !important; }
+    .card .tagline-band .tagline-rule-line { background: rgba(58,15,23,0.45) !important; }
+    .card .tagline-band .tagline-rule-dot { background: #3B302A !important; }
+    .deadline-band { background-color: #2A221D !important; background-image: none !important;
+                     border-top: 1px solid #E8B878 !important; border-bottom: 1px solid #E8B878 !important; }
+    .card .deadline-band * { color: #FFFFFF !important; }
+    .card .deadline-band .deadline-label { color: #E8B878 !important; }
+
+    .tagline-band { background-color: #8E9AA4 !important; border-top: 1px solid #E8B878 !important; border-bottom: 1px solid #E8B878 !important; }
+    .card .tagline-band * { color: #FFFFFF !important; }
+    .card .tagline-band .tagline-rule-line { background: rgba(255,255,255,0.55) !important; }
+    .card .tagline-band .tagline-rule-dot { background: #E8B878 !important; }
 
     /* ================================================================
        THANK-YOU MODAL — summary layout (standard from now on)
